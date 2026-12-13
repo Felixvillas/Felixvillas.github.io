@@ -249,17 +249,48 @@ p { margin: 0 0 .7rem; }
 
 .paper:first-of-type { padding-top: .35rem; }
 .paper:last-child { border-bottom: 0; padding-bottom: 0; }
-.paper--illustrated { grid-template-columns: minmax(0, 13.75rem) minmax(0, 1fr); }
+.paper--illustrated {
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.55rem;
+  padding-block: 1.35rem;
+}
+
+.paper-visual {
+  display: grid;
+  gap: .6rem;
+  margin: 0;
+  padding: .55rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  box-shadow: 0 .28rem .7rem rgba(32, 53, 73, .1);
+}
+
+.paper-venue-badge {
+  justify-self: start;
+  display: flex;
+  align-items: baseline;
+  gap: .45rem;
+  padding: .27rem .65rem;
+  border-radius: .18rem;
+  background: #123f82;
+  color: #fff;
+  font-size: .81rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.paper-venue-badge small {
+  border-inline-start: 1px solid #8fadd6;
+  padding-inline-start: .45rem;
+  font-size: .88em;
+}
 
 .paper-figure {
   display: block;
   width: 100%;
-  height: 7.5rem;
-  padding: .35rem;
-  object-fit: contain;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: .25rem;
+  height: auto;
 }
 
 .paper h3 {
@@ -345,7 +376,6 @@ p { margin: 0 0 .7rem; }
   .site-nav { padding-block: .55rem; }
   .site-nav ul { column-gap: .9rem; }
   .site-layout { gap: 1.75rem; grid-template-columns: 10.75rem minmax(0, 1fr); }
-  .paper--illustrated { grid-template-columns: 9rem minmax(0, 1fr); }
 }
 
 @media (max-width: 42rem) {
@@ -362,13 +392,13 @@ p { margin: 0 0 .7rem; }
   .profile-affiliation { margin-bottom: 0; }
   .profile-links { flex-flow: row wrap; gap: .3rem .9rem; margin-top: .85rem; }
   .main-content section { scroll-margin-top: 1rem; }
+  .paper--illustrated { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
+  .paper-visual { width: min(100%, 28rem); }
 }
 
 @media (max-width: 30rem) {
-  .paper--illustrated,
   .skills-grid,
   .timeline-list li { grid-template-columns: minmax(0, 1fr); }
 
-  .paper-figure { width: min(100%, 14rem); }
   .timeline-list li { row-gap: .05rem; }
 }
