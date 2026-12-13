@@ -1,221 +1,239 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Zikang Tian | AI Researcher</title>
-  <meta name="description" content="Zikang Tian, PhD at ICT, CAS. Research on LLM Agent, Reinforcement Learning, Planning and Reasoning.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zikang Tian (田子康) | Academic Homepage</title>
+  <meta name="description" content="Academic homepage of Zikang Tian (田子康), AI researcher and Ph.D. graduate of ICT, CAS. Research in LLM agents, reinforcement learning, planning, and world models.">
+  <meta name="author" content="Zikang Tian">
+  <link rel="canonical" href="https://felixvillas.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zikang Tian (田子康) | Academic Homepage">
+  <meta property="og:description" content="Research in LLM agents, reinforcement learning, planning, and world models.">
+  <meta property="og:url" content="https://felixvillas.github.io/">
+  <meta property="og:image" content="https://felixvillas.github.io/assets/photos/avatar-small.jpg">
   <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://felixvillas.github.io/",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Zikang Tian",
+        "alternateName": "田子康",
+        "image": "https://felixvillas.github.io/assets/photos/avatar-small.jpg",
+        "sameAs": [
+          "https://github.com/Felixvillas",
+          "https://scholar.google.com/citations?user=JcxwjJcAAAAJ"
+        ]
+      }
+    }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Main navigation">
+      <a class="site-name" href="./">Zikang Tian<span lang="zh-Hans">田子康</span></a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#honors">Honors &amp; Service</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<nav class="nav">
-  <div class="wrapper">
-    <span class="nav-name">Zikang Tian | 田子康</span>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#about">About</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#honors">Honors</a></li>
-    </ul>
-  </div>
-</nav>
-
-<!-- ======== HERO with photo ======== -->
-<header class="hero" id="about">
-  <div class="wrapper">
-    <div class="hero-grid">
-      <div class="hero-photo">
-        <!-- Replace with your photo: assets/photos/avatar.jpg -->
-        <img src="assets/photos/avatar.jpg" alt="Zikang Tian"
-             onerror="this.outerHTML='<div class=\'photo-placeholder\'>Place your photo at<br><b>assets/photos/avatar.jpg</b></div>'">
-      </div>
-      <div class="hero-info">
-        <h1>Zikang Tian | <span class="zh-name">田子康</span></h1>
-        <p>Ph.D., Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)</p>
-        <!-- <p>Advisors: Prof. Xing Hu &amp; Prof. Zidong Du</p> -->
-        <!-- <p>Advisors: 
-        Prof. Xing Hu <a href="https://scholar.google.com/citations?user=Hc3iRxUAAAAJ&hl=zh-CN&oi=ao" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a> & 
-        Prof. Zidong Du <a href="https://scholar.google.com/citations?user=8N9ym9YAAAAJ&hl=zh-CN&oi=ao" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-        </p> -->
-        <p>Advisors: 
-          <a href="https://scholar.google.com/citations?user=Hc3iRxUAAAAJ&hl=zh-CN&oi=ao" target="_blank">Prof. Xing Hu</a> & 
-          <a href="https://scholar.google.com/citations?user=8N9ym9YAAAAJ&hl=zh-CN&oi=ao" target="_blank">Prof. Zidong Du</a>
-        </p>
-        <div class="research">
-          My research focuses on building intelligent agents that can <b>plan</b>, <b>reason</b>, and <b>act</b> in complex environments. I am particularly interested in <b>Reinforcement Learning</b>, <b>LLM-based Agents</b>, <b>Planning</b>, and <b>Reasoning via World Models</b>.
-        </div>
-        <div class="links">
-          <a href="mailto:tianzikang1999@163.com"><svg height="14" width="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:text-bottom"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> tianzikang1999@163.com</a>
-          <a href="https://github.com/Felixvillas" target="_blank"><svg height="14" width="14" viewBox="0 0 16 16" fill="currentColor" style="vertical-align:text-bottom"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg> GitHub</a>
-          <a href="https://scholar.google.com/citations?user=JcxwjJcAAAAJ&hl=zh-CN" target="_blank">&#127891; Google Scholar</a>
-          <a href="tel:+8613930941781">&#9742; +86-139-3094-1781</a>
-          <!-- 新增的 CV 链接 -->
-          <a href="./assets/CV_ZikangTian.pdf" target="_blank">
-            <svg height="14" width="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:text-bottom">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-              <line x1="16" y1="13" x2="8" y2="13"/>
-              <line x1="16" y1="17" x2="8" y2="17"/>
-              <polyline points="10 9 9 9 8 9"/>
-            </svg> 
-            Curriculum Vitae
-          </a>
+  <div class="site-layout container">
+    <aside class="profile" aria-label="Profile and contact">
+      <div class="profile-heading">
+        <img class="portrait" src="assets/photos/avatar-small.jpg" width="384" height="512" alt="Portrait of Zikang Tian">
+        <div>
+          <h1>Zikang Tian <span lang="zh-Hans">田子康</span></h1>
+          <p class="profile-affiliation">Ph.D., ICT, CAS<br>Beijing, China</p>
         </div>
       </div>
-    </div>
-  </div>
-</header>
-
-<!-- ======== PUBLICATIONS ======== -->
-<section id="publications">
-  <div class="wrapper">
-    <h2 class="section-title">Selected Publications</h2>
-
-    <div class="pub">
-      <div class="pub-title"><a href="https://openreview.net/forum?id=yDbJHQlrbf" target="_blank">Code Driven Planning with Domain-Adaptive Selector</a> <span class="pub-badge badge-first">First Author</span> <span class="badge-cite">Cited: 1</span></div>
-      <div class="pub-authors"><strong>Zikang Tian</strong>, Shaohui Peng, Di Huang, Yewen Pu, Xing Hu, Yunji Chen, et al.</div>
-      <div class="pub-venue">ICLR 2026 (CCF-A)</div>
-      <div class="pub-desc">
-        Designed a code-generation-based agent planning framework supporting ALFWorld, Nethack, and StarCraft II.
-        Proposed Domain-Adaptive Selector via RL fine-tuning. <b>+19%</b> success rate, <b>-79%</b> token consumption vs. SOTA.
-      </div>
-    </div>
-
-    <div class="pub">
-      <div class="pub-title"><a href="https://openreview.net/forum?id=aky0dKv9ip" target="_blank">Decompose a task into generalizable subtasks in multi-agent reinforcement learning</a> <span class="pub-badge badge-first">First Author</span> <span class="badge-cite">Cited: 31</span></div>
-      <div class="pub-authors"><strong>Zikang Tian</strong>, Ruizhi Chen, Xing Hu, Ling Li, Rui Zhang, Yunji Chen, et al.</div>
-      <div class="pub-venue">NeurIPS 2023 (CCF-A)</div>
-      <div class="pub-desc">
-        Proposed task-agnostic skill extraction with adaptive semantic construction for zero-shot multi-agent generalization.
-        <b>+22%~34%</b> success rate on unseen tasks.
-      </div>
-      <div class="pub-links"><a href="https://github.com/Felixvillas/DT2GS" target="_blank"><svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor" style="vertical-align:text-bottom"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg> Code</a></div>
-    </div>
-
-    <div class="pub">
-      <div class="pub-title">Boosting VLM's Spatial Intelligence via Latent Space World Model <span class="pub-badge badge-first">First Author</span></div>
-      <div class="pub-authors"><strong>Zikang Tian</strong>, Di Huang, Shaohui Peng, Xing Hu, Yunji Chen, et al.</div>
-      <div class="pub-venue">Nature Machine Intelligence (Under Review)</div>
-      <div class="pub-desc">
-        Proposed multi-expert Latent Space World Model enabling VLMs with "mental simulation" for 3D spatial reasoning.
-        <b>+51%</b> success rate on MRT, 3D origami, and block assembly benchmarks.
-      </div>
-    </div>
-
-    <div class="pub">
-      <div class="pub-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/29376" target="_blank">HYVIN: Grounding Large Language Models with Self-Driven Skill Learning</a> <span class="pub-badge badge-collab">Co-author</span> <span class="badge-cite">Cited: 15</span></div>
-      <div class="pub-authors">Shaohui Peng, Xing Hu, ..., <strong>Zikang Tian</strong>, Yunji Chen, et al.</div>
-      <div class="pub-venue">AAAI 2024</div>
-      <div class="pub-desc">
-        Designed "Hypothesis-Verification-Induction-Deduction" framework for automated skill learning.
-        <b>+81.32%</b> success rate on BabyAI over LLM baselines.
-      </div>
-    </div>
-
-    <div class="pub">
-      <div class="pub-title"><a href="https://arxiv.org/abs/2405.15414" target="_blank">Luban: Building open-ended creative agents via autonomous embodied verification</a> <span class="pub-badge badge-collab">Co-author</span> <span class="badge-cite">Cited: 6</span></div>
-      <div class="pub-authors">Yuxuan Guo, ..., <strong>Zikang Tian</strong>, et al.</div>
-      <div class="pub-venue">Nature Machine Intelligence (Under Review)</div>
-      <div class="pub-desc">
-        Proposed an embodied agent with automated verification for open-ended functional design tasks with open goals and abstract criteria.
-      </div>
-    </div>
-
-    <div class="pub">
-      <div class="pub-title"><a href="https://openreview.net/forum?id=IBKZTaJa0U" target="_blank">Transfer-Controllable Policy for Model Protection in Deep Reinforcement Learning</a> <span class="pub-badge badge-collab">Co-author</span></div>
-      <div class="pub-authors">Ruizhi Chen, ..., <strong>Zikang Tian</strong>, Yunji Chen, et al.</div>
-      <div class="pub-venue">Under Review</div>
-      <div class="pub-desc">
-        Proposed Transfer-Controllable RL (TCRL) framework to protect deep RL policy models from unauthorized transfer.
-      </div>
-    </div>
-
-    <!-- <div class="pub" style="padding-left:1rem;border-left:3px solid var(--accent)">
-      <div class="pub-title" style="font-size:.9rem">Patent: CN118863008A</div>
-      <div class="pub-authors">Ruizhi Chen, <strong>Zikang Tian</strong>, et al. &mdash; A method and system for multi-agent policy model transfer with subtask semantic invariance.</div>
-    </div> -->
-  </div>
-</section>
-
-<!-- ======== EXPERIENCE ======== -->
-<section id="experience">
-  <div class="wrapper">
-    <h2 class="section-title">Experience</h2>
-
-    <div class="exp">
-      <div class="exp-header">
-        <span class="exp-title">Cambricon &mdash; Embodied Large Model Algorithm Intern</span>
-        <span class="exp-date">2024.10 &ndash; 2025.04</span>
-      </div>
-      <div class="exp-sub">Advisor: Prof. Xing Hu &middot; Beijing</div>
-      <ul class="exp-list">
-        <li>Built teleoperation data collection platform with dexterous hand, UR5e arm, and Apple Vision Pro for VLA training</li>
-        <li>Fine-tuned Qwen2.5-VL-7B for robotic task planning &amp; control, achieving 87% avg success rate on tabletop tasks</li>
+      <ul class="profile-links">
+        <li><a href="mailto:tianzikang1999@163.com"><span aria-hidden="true">✉</span> Email</a></li>
+        <li><a href="https://github.com/Felixvillas"><span aria-hidden="true">⌘</span> GitHub</a></li>
+        <li><a href="https://scholar.google.com/citations?user=JcxwjJcAAAAJ&amp;hl=zh-CN"><span aria-hidden="true">◇</span> Google Scholar</a></li>
+        <li><a href="assets/CV_ZikangTian.pdf"><span aria-hidden="true">↗</span> Curriculum Vitae</a></li>
+        <li><a href="tel:+8613930941781"><span aria-hidden="true">☎</span> +86-139-3094-1781</a></li>
       </ul>
-    </div>
+    </aside>
 
-    <div class="exp">
-      <div class="exp-header">
-        <span class="exp-title">Cambricon &mdash; Virtual World &amp; RL Algorithm Intern</span>
-        <span class="exp-date">2021.05 &ndash; 2021.10</span>
-      </div>
-      <div class="exp-sub">Advisor: Prof. Zidong Du &middot; Beijing</div>
-      <ul class="exp-list">
-        <li>Designed virtual survival environment Eden with diverse task types for agent training and validation</li>
-        <li>Implemented DQN, PPO, QMIX, OpenAI Five with stable convergence across survival tasks</li>
-      </ul>
-    </div>
+    <main class="main-content">
+      <section id="about" class="intro" tabindex="-1">
+        <h2>About Me</h2>
+        <p>I received my Ph.D. from the <a href="https://www.ict.ac.cn/">Institute of Computing Technology, Chinese Academy of Sciences</a> (ICT, CAS), advised by <a href="https://scholar.google.com/citations?user=Hc3iRxUAAAAJ">Prof. Xing Hu</a> and <a href="https://scholar.google.com/citations?user=8N9ym9YAAAAJ">Prof. Zidong Du</a>.</p>
+        <p>My research focuses on building intelligent agents that can <strong>plan, reason, and act</strong> in complex environments. I am particularly interested in <strong>reinforcement learning</strong>, <strong>LLM-based agents</strong>, <strong>planning</strong>, and <strong>reasoning via world models</strong>.</p>
+      </section>
+
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news-list">
+          <li><time datetime="2026">2026</time><span><a href="https://openreview.net/forum?id=yDbJHQlrbf">Code Driven Planning with Domain-Adaptive Selector</a> appeared at <strong>ICLR 2026</strong>.</span></li>
+          <li><time datetime="2024">2024</time><span><a href="https://ojs.aaai.org/index.php/AAAI/article/view/29376">Hypothesis, Verification, and Induction</a> appeared at <strong>AAAI 2024</strong>.</span></li>
+          <li><time datetime="2023">2023</time><span><a href="https://openreview.net/forum?id=aky0dKv9ip">Decompose a Task into Generalizable Subtasks</a> appeared at <strong>NeurIPS 2023</strong>.</span></li>
+        </ul>
+      </section>
+
+      <section id="publications">
+        <h2>Selected Publications</h2>
+      <article class="paper paper--illustrated">
+        <img class="paper-figure" src="assets/publications/copic.jpg" alt="Overview of the CoPiC planning framework" loading="lazy">
+        <div class="paper-body">
+          <h3><a href="https://openreview.net/forum?id=yDbJHQlrbf">Code Driven Planning with Domain-Adaptive Selector</a></h3>
+          <p class="paper-authors"><strong>Zikang Tian</strong>, Shaohui Peng, Di Huang, Yewen Pu, Xing Hu, Yunji Chen, et al.</p>
+          <p class="paper-venue">ICLR 2026 (CCF-A)</p>
+          <p>Designed a code-generation-based agent planning framework supporting ALFWorld, Nethack, and StarCraft II. Proposed Domain-Adaptive Selector via RL fine-tuning. <b>+19%</b> success rate, <b>-79%</b> token consumption vs. SOTA.</p>
+          <div class="paper-links">
+            <a href="https://openreview.net/forum?id=yDbJHQlrbf">Paper</a>
+            <span title="Citation count from July 2026">Cited: 1</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="paper paper--illustrated">
+        <img class="paper-figure" src="assets/publications/dt2gs.jpg" alt="DT2GS multi-agent task decomposition framework" loading="lazy">
+        <div class="paper-body">
+          <h3><a href="https://openreview.net/forum?id=aky0dKv9ip">Decompose a Task into Generalizable Subtasks in Multi-Agent Reinforcement Learning</a></h3>
+          <p class="paper-authors"><strong>Zikang Tian</strong>, Ruizhi Chen, Xing Hu, Ling Li, Rui Zhang, Yunji Chen, et al.</p>
+          <p class="paper-venue">NeurIPS 2023 (CCF-A)</p>
+          <p>Proposed task-agnostic skill extraction with adaptive semantic construction for zero-shot multi-agent generalization. <b>+22%~34%</b> success rate on unseen tasks.</p>
+          <div class="paper-links">
+            <a href="https://openreview.net/forum?id=aky0dKv9ip">Paper</a>
+            <a href="https://github.com/Felixvillas/DT2GS">Code</a>
+            <span title="Citation count from July 2026">Cited: 31</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-body">
+          <h3>Boosting VLM's Spatial Intelligence via Latent Space World Model</h3>
+          <p class="paper-authors"><strong>Zikang Tian</strong>, Di Huang, Shaohui Peng, Xing Hu, Yunji Chen, et al.</p>
+          <p class="paper-venue">Nature Machine Intelligence (Under Review)</p>
+          <p>Proposed multi-expert Latent Space World Model enabling VLMs with "mental simulation" for 3D spatial reasoning. <b>+51%</b> success rate on MRT, 3D origami, and block assembly benchmarks.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-body">
+          <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/29376">Hypothesis, Verification, and Induction: Grounding Large Language Models with Self-Driven Skill Learning</a></h3>
+          <p class="paper-authors">Shaohui Peng, Xing Hu, ..., <strong>Zikang Tian</strong>, Yunji Chen, et al.</p>
+          <p class="paper-venue">AAAI 2024</p>
+          <p>Designed "Hypothesis-Verification-Induction-Deduction" framework for automated skill learning. <b>+81.32%</b> success rate on BabyAI over LLM baselines.</p>
+          <div class="paper-links">
+            <a href="https://ojs.aaai.org/index.php/AAAI/article/view/29376">Paper</a>
+            <span title="Citation count from July 2026">Cited: 15</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="paper paper--illustrated">
+        <img class="paper-figure" src="assets/publications/luban.jpg" alt="Examples of structures built and verified by Luban" loading="lazy">
+        <div class="paper-body">
+          <h3><a href="https://arxiv.org/abs/2405.15414">Luban: Building Open-Ended Creative Agents via Autonomous Embodied Verification</a></h3>
+          <p class="paper-authors">Yuxuan Guo, ..., <strong>Zikang Tian</strong>, et al.</p>
+          <p class="paper-venue">Nature Machine Intelligence (Under Review)</p>
+          <p>Proposed an embodied agent with automated verification for open-ended functional design tasks with open goals and abstract criteria.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2405.15414">Paper</a>
+            <span title="Citation count from July 2026">Cited: 6</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-body">
+          <h3><a href="https://openreview.net/forum?id=IBKZTaJa0U">Transfer-Controllable Policy for Model Protection in Deep Reinforcement Learning</a></h3>
+          <p class="paper-authors">Ruizhi Chen, ..., <strong>Zikang Tian</strong>, Yunji Chen, et al.</p>
+          <p class="paper-venue">Under Review</p>
+          <p>Proposed Transfer-Controllable RL (TCRL) framework to protect deep RL policy models from unauthorized transfer.</p>
+          <div class="paper-links">
+            <a href="https://openreview.net/forum?id=IBKZTaJa0U">Paper</a>
+          </div>
+        </div>
+      </article>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <ul class="timeline-list">
+          <li><span class="entry-date">2021.08–2026.06</span><span><strong>Ph.D. in Computer Science and Technology</strong><br>Institute of Computing Technology, Chinese Academy of Sciences</span></li>
+          <li><span class="entry-date">2016.08–2020.06</span><span><strong>Bachelor’s in Information and Computing Science</strong><br>Hebei University of Technology</span></li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <h2>Internships</h2>
+        <article class="experience-entry">
+          <div class="entry-heading">
+            <h3>Cambricon &mdash; Embodied Large Model Algorithm Intern</h3>
+            <span class="entry-date">2024.10 &ndash; 2025.04</span>
+          </div>
+          <div class="entry-meta">Advisor: Prof. Xing Hu &middot; Beijing</div>
+          <ul>
+            <li>Built teleoperation data collection platform with dexterous hand, UR5e arm, and Apple Vision Pro for VLA training</li>
+            <li>Fine-tuned Qwen2.5-VL-7B for robotic task planning &amp; control, achieving 87% avg success rate on tabletop tasks</li>
+          </ul>
+        </article>
+
+        <article class="experience-entry">
+          <div class="entry-heading">
+            <h3>Cambricon &mdash; Virtual World &amp; RL Algorithm Intern</h3>
+            <span class="entry-date">2021.05 &ndash; 2021.10</span>
+          </div>
+          <div class="entry-meta">Advisor: Prof. Zidong Du &middot; Beijing</div>
+          <ul>
+            <li>Designed virtual survival environment Eden with diverse task types for agent training and validation</li>
+            <li>Implemented DQN, PPO, QMIX, OpenAI Five with stable convergence across survival tasks</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="honors">
+        <h2>Honors &amp; Service</h2>
+        <ul class="timeline-list">
+          <li><span class="entry-date">2025–2026</span><span>Reviewer for NeurIPS 2025 and AAAI 2026</span></li>
+          <li><span class="entry-date">2024</span><span>Merit Student, University of Chinese Academy of Sciences</span></li>
+          <li><span class="entry-date">2024</span><span>Outstanding Student, State Key Lab of Processors, ICT, CAS</span></li>
+          <li><span class="entry-date">2019, 2020</span><span>Second-class Scholarship, Hebei University of Technology</span></li>
+          <li><span class="entry-date">2017, 2018</span><span>Third-class Scholarship, Hebei University of Technology</span></li>
+        </ul>
+      </section>
+
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Programming &amp; Tools</h3>
+            <p>Python, C/C++, Linux, Shell, Git</p>
+          </div>
+          <div class="skill-group">
+            <h3>LLM &amp; Agent</h3>
+            <p>Transformer, LLaMA, Qwen, LLaMA-Factory (SFT/DPO/PPO/GRPO/DAPO), LoRA/QLoRA, ReAct, Tool Use, Code Generation</p>
+          </div>
+          <div class="skill-group">
+            <h3>Reinforcement Learning</h3>
+            <p>DQN, PPO, SAC, A3C, Reward Shaping, Multi-Agent, Robosuite, MimicGen, Robomimic</p>
+          </div>
+          <div class="skill-group">
+            <h3>English</h3>
+            <p>CET-6: 579</p>
+          </div>
+        </div>
+      </section>
+    </main>
   </div>
-</section>
 
-<!-- ======== SKILLS ======== -->
-<section id="skills" style="background:var(--bg-alt)">
-  <div class="wrapper">
-    <h2 class="section-title">Technical Skills</h2>
-    <div class="skills-section">
-      <div class="skill-group">
-        <h3>Programming &amp; Tools</h3>
-        <p>Python, C/C++, Linux, Shell, Git</p>
-      </div>
-      <div class="skill-group">
-        <h3>LLM &amp; Agent</h3>
-        <p>Transformer, LLaMA, Qwen, LLaMA-Factory (SFT/DPO/PPO/GRPO/DAPO), LoRA/QLoRA, ReAct, Tool Use, Code Generation</p>
-      </div>
-      <div class="skill-group">
-        <h3>Reinforcement Learning</h3>
-        <p>DQN, PPO, SAC, A3C, Reward Shaping, Multi-Agent, Robosuite, MimicGen, Robomimic</p>
-      </div>
-      <div class="skill-group">
-        <h3>English</h3>
-        <p>CET-6: 579</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======== HONORS ======== -->
-<section id="honors">
-  <div class="wrapper">
-    <h2 class="section-title">Honors &amp; Service</h2>
-    <table class="honors-table">
-      <tr><td>NeurIPS 2025 Reviewer, AAAI 2026 Reviewer</td><td>Academic Service</td></tr>
-      <tr><td>Merit Student, University of Chinese Academy of Sciences</td><td>2024</td></tr>
-      <tr><td>Outstanding Student, State Key Lab of Processors, ICT, CAS</td><td>2024</td></tr>
-      <tr><td>Second-class Scholarship, Hebei University of Technology</td><td>2019, 2020</td></tr>
-      <tr><td>Third-class Scholarship, Hebei University of Technology</td><td>2017, 2018</td></tr>
-    </table>
-  </div>
-</section>
-
-<footer class="footer">
-  <p>&copy; 2025 Zikang Tian &middot; Last updated April 2025</p>
-</footer>
-
-<script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container">© 2026 Zikang Tian</div>
+  </footer>
 </body>
 </html>
