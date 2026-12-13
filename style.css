@@ -354,6 +354,11 @@ p { margin: 0 0 .7rem; }
   margin: .4rem 0 0;
 }
 
+.analytics-map {
+  max-width: 31.25rem;
+  margin-inline: auto;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   padding-block: 1.25rem;
