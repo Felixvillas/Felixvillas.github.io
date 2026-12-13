@@ -1,3 +1,20 @@
+/* Font Awesome Free 5.15.4, licensed under the SIL OFL 1.1. */
+@font-face {
+  font-family: "Font Awesome Solid";
+  src: url("assets/fonts/fa-solid-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: block;
+  unicode-range: U+F095, U+F0E0, U+F15C, U+F19D;
+}
+
+@font-face {
+  font-family: "Font Awesome Brands";
+  src: url("assets/fonts/fa-brands-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+  unicode-range: U+F09B;
+}
+
 :root {
   color-scheme: light;
   --text: #242c33;
@@ -167,16 +184,22 @@ p { margin: 0 0 .7rem; }
 
 .profile-links a {
   display: inline-flex;
-  align-items: baseline;
-  gap: .35rem;
+  align-items: center;
+  gap: .45rem;
   color: var(--text);
   text-decoration: none;
 }
 
-.profile-links a span {
-  width: 1rem;
+.profile-icon {
+  flex: none;
+  inline-size: 1.15rem;
+  font: 900 .94rem/1 "Font Awesome Solid";
   text-align: center;
-  color: var(--venue);
+}
+
+.profile-icon--brand {
+  font-family: "Font Awesome Brands";
+  font-weight: 400;
 }
 
 .main-content { max-width: 55rem; }
