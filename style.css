@@ -372,18 +372,8 @@ p { margin: 0 0 .7rem; }
 }
 
 .analytics-map {
-  display: block;
   max-width: 31.25rem;
   margin-inline: auto;
-  text-align: center;
-  font-size: .9rem;
-}
-
-.analytics-map img {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-bottom: .4rem;
 }
 
 .site-footer {
