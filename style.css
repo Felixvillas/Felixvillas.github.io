@@ -269,9 +269,6 @@ p { margin: 0 0 .7rem; }
 
 .paper-venue-badge {
   justify-self: start;
-  display: flex;
-  align-items: baseline;
-  gap: .45rem;
   padding: .27rem .65rem;
   border-radius: .18rem;
   background: #123f82;
@@ -279,12 +276,6 @@ p { margin: 0 0 .7rem; }
   font-size: .81rem;
   font-weight: 700;
   line-height: 1.2;
-}
-
-.paper-venue-badge small {
-  border-inline-start: 1px solid #8fadd6;
-  padding-inline-start: .45rem;
-  font-size: .88em;
 }
 
 .paper-figure {

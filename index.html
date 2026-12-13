@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://felixvillas.github.io/">
   <meta property="og:image" content="https://felixvillas.github.io/assets/photos/avatar-small.jpg">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -87,7 +87,7 @@
         <h2><span aria-hidden="true">📑</span> Selected Publications</h2>
       <article class="paper paper--illustrated">
         <figure class="paper-visual">
-          <figcaption class="paper-venue-badge">ICLR 2026 <small>CCF-A</small></figcaption>
+          <figcaption class="paper-venue-badge">ICLR 2026</figcaption>
           <img class="paper-figure" src="assets/publications/copic.jpg?v=2" width="1072" height="604" alt="CoPiC Figure 1 comparing iterative replanning with multiple planning programs and a domain-adaptive selector" loading="lazy">
         </figure>
         <div class="paper-body">
@@ -103,7 +103,7 @@
 
       <article class="paper paper--illustrated">
         <figure class="paper-visual">
-          <figcaption class="paper-venue-badge">NeurIPS 2023 <small>CCF-A</small></figcaption>
+          <figcaption class="paper-venue-badge">NeurIPS 2023</figcaption>
           <img class="paper-figure" src="assets/publications/dt2gs.jpg?v=2" width="1080" height="490" alt="DT2GS learns reusable subtasks in 8m and transfers them to 10m_vs_11m" loading="lazy">
         </figure>
         <div class="paper-body">
@@ -118,12 +118,15 @@
         </div>
       </article>
 
-      <article class="paper">
+      <article class="paper paper--illustrated">
+        <figure class="paper-visual">
+          <figcaption class="paper-venue-badge">Under Review</figcaption>
+          <img class="paper-figure" src="assets/publications/spatial-reasoning.jpg" width="1249" height="832" alt="Figure 1 showing direct supervision of visual-token prediction and spatial reasoning accuracy across six task families" loading="lazy">
+        </figure>
         <div class="paper-body">
-          <h3>Boosting VLM's Spatial Intelligence via Latent Space World Model</h3>
+          <h3>Spatial Reasoning Through Directly Supervised Visual Token Prediction</h3>
           <p class="paper-authors"><strong>Zikang Tian</strong>, Di Huang, Shaohui Peng, Xing Hu, Yunji Chen, et al.</p>
-          <p class="paper-venue">Nature Machine Intelligence (Under Review)</p>
-          <p>Proposed multi-expert Latent Space World Model enabling VLMs with "mental simulation" for 3D spatial reasoning. <b>+51%</b> success rate on MRT, 3D origami, and block assembly benchmarks.</p>
+          <p>Directly supervises a world model to predict the visual tokens resulting from spatial operations. The vision-language model uses those predicted states to continue reasoning, reaching <b>94.50%</b> mean accuracy across six task families.</p>
         </div>
       </article>
 
