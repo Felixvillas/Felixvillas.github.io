@@ -251,6 +251,8 @@ p { margin: 0 0 .7rem; }
 .paper:last-child { border-bottom: 0; padding-bottom: 0; }
 .paper--illustrated { grid-template-columns: minmax(0, 13.75rem) minmax(0, 1fr); }
 
+.paper-figure-link { display: block; cursor: zoom-in; }
+
 .paper-figure {
   display: block;
   width: 100%;
@@ -261,6 +263,8 @@ p { margin: 0 0 .7rem; }
   border: 1px solid var(--line);
   border-radius: .25rem;
 }
+
+.paper-figure-link:hover .paper-figure { border-color: var(--link); }
 
 .paper h3 {
   margin: 0 0 .3rem;
@@ -369,6 +373,7 @@ p { margin: 0 0 .7rem; }
   .skills-grid,
   .timeline-list li { grid-template-columns: minmax(0, 1fr); }
 
-  .paper-figure { width: min(100%, 14rem); }
+  .paper-figure,
+  .paper-figure-link { width: min(100%, 14rem); }
   .timeline-list li { row-gap: .05rem; }
 }
