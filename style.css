@@ -354,15 +354,6 @@ p { margin: 0 0 .7rem; }
   margin: .4rem 0 0;
 }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .85rem 1.5rem;
-}
-
-.skill-group h3 { margin: 0 0 .23rem; }
-.skill-group p { margin: 0; }
-
 .site-footer {
   border-top: 1px solid var(--line);
   padding-block: 1.25rem;
@@ -397,7 +388,6 @@ p { margin: 0 0 .7rem; }
 }
 
 @media (max-width: 30rem) {
-  .skills-grid,
   .timeline-list li { grid-template-columns: minmax(0, 1fr); }
 
   .timeline-list li { row-gap: .05rem; }
