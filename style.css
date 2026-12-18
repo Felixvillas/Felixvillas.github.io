@@ -13,7 +13,7 @@
   src: url("assets/fonts/fa-solid-900.woff2") format("woff2");
   font-weight: 900;
   font-display: block;
-  unicode-range: U+F095, U+F0E0, U+F15C, U+F19D;
+  unicode-range: U+F02B, U+F080, U+F095, U+F0A1, U+F0B1, U+F0E0, U+F15C, U+F19D;
 }
 
 @font-face {
@@ -412,3 +412,10 @@ p { margin: 0 0 .7rem; }
 
 .intro a,
 .news-list a { color: #000; }
+
+.section-icon {
+  display: inline-block;
+  color: #000;
+  font: 900 .78em/1 "Font Awesome Solid";
+  vertical-align: .02em;
+}
