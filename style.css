@@ -301,10 +301,16 @@ p { margin: 0 0 .7rem; }
   font-size: 1.2rem;
 }
 
-.paper h3 a {
-  color: var(--text);
-  text-decoration: none;
+.paper h3,
+.paper h3 a,
+.paper-authors .author-self {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .19em;
 }
+
+.paper-authors .author-self { font-weight: 400; }
 
 .paper h3 a:hover { color: var(--link-hover); text-decoration: underline; }
 
