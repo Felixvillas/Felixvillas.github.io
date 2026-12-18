@@ -283,7 +283,7 @@ p { margin: 0 0 .7rem; }
   justify-self: start;
   padding: .27rem .65rem;
   border-radius: .18rem;
-  background: #000;
+  background: #123f82;
   color: #fff;
   font-size: .81rem;
   font-weight: 700;
@@ -409,9 +409,6 @@ p { margin: 0 0 .7rem; }
   .paper--illustrated { grid-template-columns: minmax(0, 1fr); gap: .95rem; }
   .paper-visual { width: min(100%, 28rem); }
 }
-
-.intro a,
-.news-list a { color: #000; }
 
 .section-icon {
   display: inline-block;
