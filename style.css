@@ -310,7 +310,7 @@ p { margin: 0 0 .7rem; }
   text-underline-offset: .19em;
 }
 
-.paper-authors .author-self { font-weight: 400; }
+.paper-authors .author-self { color: inherit; font-weight: 400; }
 
 .paper h3 a:hover { color: var(--link-hover); text-decoration: underline; }
 
